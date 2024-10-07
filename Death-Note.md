@@ -18,7 +18,7 @@ Les personnages que nous voyons le plus souvent sont :
 * _L_
 * _Misa Amane_
 
-Voici une citation de l'un des personnages de Death note du protagoniste
+Voici une citation de l'un des personnages de Death note du protagoniste :
 
 ```
 Ce monde est pourri et ceux qui le font pourrir méritent de mourir. Quelqu'un doit le faire, alors pourquoi pas moi ? 
