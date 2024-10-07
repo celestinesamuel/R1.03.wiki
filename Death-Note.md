@@ -10,9 +10,9 @@ Death note est une oeuvre assez unique qui est du genre policier, thriller, crim
 Nous allons suivre l'histoire de Light Yagami un lycéen de 17ans qui trouve ce fameux cahier dans la cour de récréation et qui changera radicalement sa vie. 
 
 Les personnages que nous voyons le plus souvent sont :
-* Light Yagami
-* Ryuk
-* L
-* Misa Amane
+* _Light Yagami_
+* _Ryuk_
+* _L_
+* _Misa Amane_
 
 En 2017, un film sur Death Note est sortie sur Netflix.
