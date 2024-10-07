@@ -14,3 +14,5 @@ Les personnages que nous voyons le plus souvent sont :
 * Ryuk
 * L
 * Misa Amane
+
+En 2017, un film sur Death Note est sortie sur Netflix.
