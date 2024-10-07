@@ -21,11 +21,14 @@ Les personnages que nous voyons le plus souvent sont :
 Voici une citation de l'un des personnages de Death note du protagoniste :
 
 ```
-Ce monde est pourri et ceux qui le font pourrir méritent de mourir. Quelqu'un doit le faire, alors pourquoi pas moi ? 
-Même si cela signifie sacrifier mon esprit et mon âme, cela en vaut la peine. Parce que le monde… ne peut pas continuer comme ça. 
+Ce monde est pourri et ceux qui le font pourrir méritent de mourir. 
+Quelqu'un doit le faire, alors pourquoi pas moi ? 
+Même si cela signifie sacrifier mon esprit et mon âme, cela en vaut la peine. 
+Parce que le monde… ne peut pas continuer comme ça. 
 Je me demande… et si quelqu'un d'autre avait ramassé ce carnet ? 
 Y a-t-il quelqu'un d'autre que moi qui serait prêt à éliminer la vermine du monde ? 
 Si je ne le fais pas, alors qui le fera ? 
-C'est juste ça : il n'y a personne, mais je peux le faire. En fait, je suis le seul à le pouvoir. Je vais le faire. 
+C'est juste ça : il n'y a personne, mais je peux le faire. En fait, je suis le seul à le pouvoir. 
+Je vais le faire. 
 En utilisant le note de décès, je changerai le monde.
 ```
