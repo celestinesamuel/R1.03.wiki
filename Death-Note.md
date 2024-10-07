@@ -2,7 +2,7 @@
 
 ### Présentation ###
 
-**Death Note** traduit littéralement par "Cahier de la mort" est un manga écrit par **Tsugumi Ōba** et dessiné par **Takeshi Obata**Sortie en **2003** en manga et en **2006** avec un anime.
+**Death Note** traduit littéralement par "Cahier de la mort" est un manga écrit par **Tsugumi Ōba** et dessiné par **Takeshi Obata** sortie en **2003** en manga et en **2006** avec un anime.
 Il existe 13 tomes en manga et 37 episodes en animé. C'est un manga de type Shonen.
 
 Death note est une oeuvre assez unique qui est du genre policier, thriller, crime, psycologie ainsi que mystérieux. Il y a également de la fantasy avec des Shinigami traduit littéralement par "Dieu de la mort".
