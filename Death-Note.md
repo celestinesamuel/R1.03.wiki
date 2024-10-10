@@ -34,6 +34,7 @@ En utilisant le note de décès, je changerai le monde.
 ```
 
 
+
 ### Plateforme ###
 
 **Death Note** peut être regarder dans certain site ou application comme :
@@ -44,6 +45,34 @@ En utilisant le note de décès, je changerai le monde.
 
 > Netflix
 
-**Death Note** est également disponible en manga qu'il faut acheter en ligne ou en magasin autrement, il y a des sites qui permet cette oeuvre directement depuis internet comme : 
+**Death Note** est également disponible en manga qu'il faut acheter en ligne ou en magasin autrement, il y a des sites qui permet cette œuvre directement depuis internet comme : 
 
 > Anime Sama
+
+
+
+### Personnage Important ###
+
+**Light Yagami** 
+
+![Light Yagami](https://pbs.twimg.com/profile_images/1188396016401354752/VpE97MnS_400x400.jpg) 
+
+_Protagoniste de l'ouvrage Death Note, il est un lycéen qui est assez ennuyer de sa vie. Un jour, en étant distrait en cours et en regardant par la fenêtre, il a pu observer un cahier tombant du ciel. Après les cours, ce lycéen de 17ans ramassa ce cahier et commença à lire ce qu'il y avait dedans. D'après ce livre, si on n'écrit le nom et le prénom d'une personne tout en pensant à son visage alors cette personne décède. Bien que Light Yagami cru a une farce assez élaboré, il se rend vite compte que ce cahier est vraiment anormal et possède un pouvoir meurtrier. Pour sa soi disant "paix", il commença à éliminer tout les criminels du monde entier sous le nom de Kira avec comme projet de devenir le dieu de ce nouveau monde._
+
+**Misa Amane**
+
+![Misa Amane](https://i.pinimg.com/564x/76/e7/4c/76e74cf374d112f1e36f632bc4f690dc.jpg)
+
+_Misa Amane est une actrice assez célèbre et connu dans le Japon. Un jour, elle se fait sauver par Kira à l'aide de son cahier et depuis ce jour, elle chercha son identité afin de le remercier. Elle obtiens à l'aide d'un dieu de la mort un Death Note qui lui permet d'éliminer ses cibles. Elle possède également des yeux de dieu de la mort qui en réduisant la moitié de son espérance de vie, connaitre le nom, prénom ainsi que l'espérance de vie de toute les personnes ne possédant pas un Death Note. Après avoir retrouvé Kira, elle est prête à partager ses crimes et à rendre le monde meilleuyr en éliminant tout les criminels._
+
+**Ryuk**
+
+![Ryuk](https://openseauserdata.com/files/7cdbf6f7cd99a814974b28a55ca8ee38.jpg)
+
+_Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour échapper à son triste destin nauséabonde, il décida de s'amuser en jetant son Death Note dans le monde des humains. Depuis qu'il accompagne désormais constamment Light Yagami, il est désormais content que sa vie d'avant ce sois arrêter et peut manger désormais des bonnes pomme bien mure du monde des humains. ~~Malheureusement, chaque chose a une fin alors il écrit dans son propre Death Note personnel le nom de notre protagoniste Light Yagami.~~_
+
+**L**
+
+![L](https://avatarfiles.alphacoders.com/364/364764.jpg)
+
+_L est l'antagoniste direct de Kira. Il est à la fois les 3 plus grands détective du monde sans que personne ne le sache. Il enquête actuellement sur l'affaire Kira et est prêt à tout pour le stopper. Personne ne connait son vrai nom hormis son majordome direct Watari qui à succomber à cause de Kira. L est puérile et déteste perdre et est capable d'employer des criminels pour stopper Kira. Il a des soupons sur Light Yagami bien que ceci ne soit pas très concluant. Dans ses subordonnés direct, il y a le père de Light Yagami qui est Soichiro Yagami directeur de la police._
