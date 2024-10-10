@@ -32,3 +32,18 @@ C'est juste ça : il n'y a personne, mais je peux le faire. En fait, je suis le 
 Je vais le faire. 
 En utilisant le note de décès, je changerai le monde.
 ```
+
+
+### Plateforme ###
+
+**Death Note** peut être regarder dans certain site ou application comme :
+
+> Anime Sama
+
+> Youtube
+
+> Netflix
+
+**Death Note** est également disponible en manga qu'il faut acheter en ligne ou en magasin autrement, il y a des sites qui permet cette oeuvre directement depuis internet comme : 
+
+> Anime Sama
