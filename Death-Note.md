@@ -69,7 +69,7 @@ _Misa Amane est une actrice assez célèbre et connu dans le Japon. Un jour, ell
 
 ![Ryuk](https://openseauserdata.com/files/7cdbf6f7cd99a814974b28a55ca8ee38.jpg)
 
-_Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour échapper à son triste destin nauséabonde, il décida de s'amuser en jetant son Death Note dans le monde des humains. Depuis qu'il accompagne désormais constamment Light Yagami, il est désormais content que sa vie d'avant ce sois arrêter et peut manger désormais des bonnes pomme bien mure du monde des humains. ~~Malheureusement, chaque chose a une fin alors il écrit dans son propre Death Note personnel le nom de notre protagoniste Light Yagami.~~_
+_Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour échapper à son triste destin nauséabonde, il décida de s'amuser en jetant son Death Note dans le monde des humains. Depuis qu'il accompagne désormais constamment Light Yagami, il est désormais content que sa vie d'avant ce sois arrêter et peut manger désormais des bonnes pomme bien mure du monde des humains. <span style="color: #FF0000">~~Malheureusement, chaque chose a une fin alors il écrit dans son propre Death Note personnel le nom de notre protagoniste Light Yagami.~~</span> Bien que son histoire avec Light soit terminé, il c'est très bien amusé._
 
 **L**
 
