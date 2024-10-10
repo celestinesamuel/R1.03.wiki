@@ -18,7 +18,7 @@ Les personnages que nous voyons le plus souvent sont :
 * _L_
 * _Misa Amane_
 
-Voici une citation de l'un des personnages de Death note du protagoniste :
+Voici une ``citation`` de l'un des personnages de Death note du protagoniste :
 
 ```
 Ce monde est pourri et ceux qui le font pourrir méritent de mourir. 
@@ -69,10 +69,22 @@ _Misa Amane est une actrice assez célèbre et connu dans le Japon. Un jour, ell
 
 ![Ryuk](https://openseauserdata.com/files/7cdbf6f7cd99a814974b28a55ca8ee38.jpg)
 
-_Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour échapper à son triste destin nauséabonde, il décida de s'amuser en jetant son Death Note dans le monde des humains. Depuis qu'il accompagne désormais constamment Light Yagami, il est désormais content que sa vie d'avant ce sois arrêter et peut manger désormais des bonnes pomme bien mure du monde des humains. <span style="color: #FF0000">~~Malheureusement, chaque chose a une fin alors il écrit dans son propre Death Note personnel le nom de notre protagoniste Light Yagami.~~</span> Bien que son histoire avec Light soit terminé, il c'est très bien amusé._
+_Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour échapper à son triste destin nauséabonde, il décida de s'amuser en jetant son Death Note dans le monde des humains. Depuis qu'il accompagne désormais constamment Light Yagami, il est désormais content que sa vie d'avant ce sois arrêter et peut manger désormais des bonnes pomme bien mure du monde des humains. <span style="color: #FF0000"> ~~Malheureusement, chaque chose a une fin alors il écrit dans son propre Death Note personnel le nom de notre protagoniste Light Yagami.~~ </span> Bien que son histoire avec Light soit terminé, il c'est très bien amusé._
 
 **L**
 
 ![L](https://avatarfiles.alphacoders.com/364/364764.jpg)
 
 _L est l'antagoniste direct de Kira. Il est à la fois les 3 plus grands détective du monde sans que personne ne le sache. Il enquête actuellement sur l'affaire Kira et est prêt à tout pour le stopper. Personne ne connait son vrai nom hormis son majordome direct Watari qui à succomber à cause de Kira. L est puérile et déteste perdre et est capable d'employer des criminels pour stopper Kira. Il a des soupons sur Light Yagami bien que ceci ne soit pas très concluant. Dans ses subordonnés direct, il y a le père de Light Yagami qui est Soichiro Yagami directeur de la police._
+
+### Kira ###
+Vidéo sur [la fin de Kira](https://www.youtube.com/watch?v=9iUFtcQ6rPI&ab_channel=Zaynox).
+
+Voici un tableau sur les différents Kira au cours de l'histoire.
+
+| Kira  | Death Note          |
+| :--------------- |:---------------:|
+| 1er Light Yagami  |   Death Note Ryuk        |
+| 2nd Misa Amane  | Death Note Rem             |
+| 3th Kyosuke Higuchi  | Death Note Rem          |
+| 4eme Mikami  | Death Note Ryuk          |
