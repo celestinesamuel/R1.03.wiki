@@ -130,4 +130,4 @@ Dans **Death Note** s’affrontent deux antagonistes, qui défendent chacun leur
 
 ## Source
 
-Toute les sources proviennent soit du wiki Death Note, soit de l'oeuvre original.
+Toute les sources proviennent soit du wiki Death Note, soit de l'œuvre original.
