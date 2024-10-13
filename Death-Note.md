@@ -69,7 +69,7 @@ _Misa Amane est une actrice assez célèbre et connu dans le Japon. Un jour, ell
 
 ![Ryuk](https://openseauserdata.com/files/7cdbf6f7cd99a814974b28a55ca8ee38.jpg)
 
-_Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour échapper à son triste destin nauséabonde, il décida de s'amuser en jetant son Death Note dans le monde des humains. Depuis qu'il accompagne désormais constamment Light Yagami, il est désormais content que sa vie d'avant ce sois arrêter et peut manger désormais des bonnes pomme bien mure du monde des humains. <span style="color: #FF0000"> ~~Malheureusement, chaque chose a une fin alors il écrit dans son propre Death Note personnel le nom de notre protagoniste Light Yagami.~~ </span> Bien que son histoire avec Light soit terminé, il c'est très bien amusé._
+_Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour échapper à son triste destin nauséabonde, il décida de s'amuser en jetant son Death Note dans le monde des humains. Depuis qu'il accompagne désormais constamment Light Yagami, il est désormais content que sa vie d'avant ce sois arrêter et peut manger désormais des bonnes pomme bien mure du monde des humains. ~~Malheureusement, chaque chose a une fin alors il écrit dans son propre Death Note personnel le nom de notre protagoniste Light Yagami.~~ Bien que son histoire avec Light soit terminé, il c'est très bien amusé._
 
 **L**
 
@@ -93,23 +93,29 @@ Voici un tableau sur les différents Kira au cours de l'histoire.
 
 Voici quelque citation de personnage : 
 
-<details open>
+<details close>
 <summary>Light Yagami 👹</summary>
 <br>
 "Les humains finissent toujours par mourir un jour… Et rien ne les attend après la mort."
-</details>
-<details open>
+</details open>
+<details close>
 <summary>Misa Amane 🥉</summary>
 <br>
 "A moins que quelqu'un ne fasse le premier pas, rien ne se passera."
-</details>
-<details open>
+</details open>
+<details close>
 <summary>Ryuk 🥇</summary>
 <br>
 "Quand tu mourras, ce sera moi qui écrirai ton nom dans mon Death Note."
-</details>
-<details open>
+</details open>
+<details close>
 <summary>L (L Lawliet) 🥈</summary>
 <br>
 "Kira est puéril et il déteste perdre... Je suis aussi puéril et je déteste perdre. C'est comme ça que je le sais."
-</details>
+</details open>
+
+Voici une [Scène iconique de l'anime](https://www.youtube.com/watch?v=MxsETnCD43c).
+
+## Morale
+**Death Note** est une œuvre qui nous montre un _oxymores_, car essayer de rendre le monde meilleur et tuant les méchants fait de nous un méchant car on fait du mal a une personne serte qui a commis un délie donc cela fini de nous aussi un méchant. <br>
+Dans **Death Note** s’affrontent deux antagonistes, qui défendent chacun leur vision de la justice. D’un côté, le personnage principal Light Yagami alias Kira, propriétaire du fameux cahier de la mort, et de l’autre L, un détective déterminé à tout pour l’arrêter.
