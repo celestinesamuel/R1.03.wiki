@@ -1,1 +1,1 @@
-Voici un projet présenté par Celestine Samuel et Diaz Gwenn sur **Death Note** et **Jujutsu Kaisen**
+Voici un projet présenté par *Celestine Samuel* et *Diaz Gwenn* sur **Death Note** et **Jujutsu Kaisen**
