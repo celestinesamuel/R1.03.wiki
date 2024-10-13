@@ -1,1 +1,1 @@
-Welcome to the R1.03 wiki!
+Voici un projet présenté par Celestine Samuel et Diaz Gwenn sur **Death Note** et **Jujutsu Kaisen**
