@@ -125,3 +125,5 @@ Voici une [Scène iconique de l'anime](https://www.youtube.com/watch?v=MxsETnCD4
 ## Morale
 **Death Note** est une œuvre qui nous montre un _oxymores_, car essayer de rendre le monde meilleur et tuant les méchants fait de nous un méchant car on fait du mal a une personne serte qui a commis un délie donc cela fini de nous aussi un méchant. <br>
 Dans **Death Note** s’affrontent deux antagonistes, qui défendent chacun leur vision de la justice. D’un côté, le personnage principal Light Yagami alias Kira, propriétaire du fameux cahier de la mort, et de l’autre L, un détective déterminé à tout pour l’arrêter.
+
+![Death Note](https://media.ouest-france.fr/v1/pictures/MjAyMDExOWU3MjRiYTZiZDQ1MzVmZDgxNzVlYWZkOTk0MTVmNzQ?width=1260&height=708&focuspoint=50,25&cropresize=1&client_id=bpeditorial&sign=ead17960542dc1b0d95f11c6eda9dc31a9f64444e1e6fc1654969db2b2b516ab)
