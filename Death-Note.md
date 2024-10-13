@@ -88,3 +88,28 @@ Voici un tableau sur les différents Kira au cours de l'histoire.
 | 2nd Misa Amane  | Death Note Rem             |
 | 3th Kyosuke Higuchi  | Death Note Rem          |
 | 4eme Teru Mikami  | Death Note Ryuk          |
+
+## Citation
+
+Voici quelque citation de personnage : 
+
+<details open>
+<summary>Light Yagami 👹</summary>
+<br>
+"Les humains finissent toujours par mourir un jour… Et rien ne les attend après la mort."
+</details>
+<details open>
+<summary>Misa Amane 🥉</summary>
+<br>
+"A moins que quelqu'un ne fasse le premier pas, rien ne se passera."
+</details>
+<details open>
+<summary>Ryuk 🥇</summary>
+<br>
+"Quand tu mourras, ce sera moi qui écrirai ton nom dans mon Death Note."
+</details>
+<details open>
+<summary>L (L Lawliet) 🥈</summary>
+<br>
+"Kira est puéril et il déteste perdre... Je suis aussi puéril et je déteste perdre. C'est comme ça que je le sais."
+</details>
