@@ -1,6 +1,6 @@
 # Death Note
 
-### Présentation ###
+## Présentation
 ![Death Note](https://images8.alphacoders.com/722/722191.png)
 **Death Note** traduit littéralement par **"Cahier de la mort"** est un manga de type shonen écrit par **Tsugumi Ōba** et dessiné par **Takeshi Obata** sortie en **2003** en manga et en **2006** avec un anime.
 Il existe 13 tomes en manga et 37 episodes en animé. 
@@ -35,7 +35,7 @@ En utilisant le note de décès, je changerai le monde.
 
 
 
-### Plateforme ###
+## Plateforme
 
 **Death Note** peut être regarder dans certain site ou application comme :
 
@@ -51,7 +51,7 @@ En utilisant le note de décès, je changerai le monde.
 
 
 
-### Personnage Important ###
+## Personnage Important
 
 **Light Yagami** 
 
@@ -77,7 +77,7 @@ _Ryuk est un Shinigami (Dieu de la mort) qui s'ennuyait dans son monde. Pour éc
 
 _L est l'antagoniste direct de Kira. Il est à la fois les 3 plus grands détective du monde sans que personne ne le sache. Il enquête actuellement sur l'affaire Kira et est prêt à tout pour le stopper. Personne ne connait son vrai nom hormis son majordome direct Watari qui à succomber à cause de Kira. L est puérile et déteste perdre et est capable d'employer des criminels pour stopper Kira. Il a des soupons sur Light Yagami bien que ceci ne soit pas très concluant. Dans ses subordonnés direct, il y a le père de Light Yagami qui est Soichiro Yagami directeur de la police._
 
-### Kira ###
+## Kira
 Vidéo sur [la fin de Kira](https://www.youtube.com/watch?v=9iUFtcQ6rPI&ab_channel=Zaynox).
 
 Voici un tableau sur les différents Kira au cours de l'histoire.
@@ -87,4 +87,4 @@ Voici un tableau sur les différents Kira au cours de l'histoire.
 | 1er Light Yagami  |   Death Note Ryuk        |
 | 2nd Misa Amane  | Death Note Rem             |
 | 3th Kyosuke Higuchi  | Death Note Rem          |
-| 4eme Mikami  | Death Note Ryuk          |
+| 4eme Teru Mikami  | Death Note Ryuk          |
