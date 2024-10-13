@@ -33,6 +33,12 @@ Je vais le faire.
 En utilisant le note de décès, je changerai le monde.
 ```
 
+## Résumé & Règle
+
+**Death Note** raconte l'histoire d'un etudiant *Light Yagami* qui s'ennui, qui trouve un carnet (Death Note) qui peut tuer une personne si on inscrit le nom et prénom de la personne à l'intérieur, il meurt soit d'une crise cardiaque ou de la mort que tu as écrite dans le carnet. <br>
+Désormais, voici une image qui vous montreras toute les règles du **Death Note** si vous cliquez dessus. <br>
+
+[![Règle Cahier](https://i.servimg.com/u/f45/17/55/83/32/tm/410.jpg)](https://deathnote.fandom.com/fr/wiki/Guide_d%27utilisation_du_Death_Note)
 
 
 ## Plateforme
